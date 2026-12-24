@@ -5,5 +5,6 @@ window.ROVA = {
   phone: '01069943749',        // رقم الموبايل والواتساب
   map: 'https://maps.app.goo.gl/VW9zW2YTgBFqYejP9',
   instagram: 'https://www.instagram.com/rova.hm',
-  facebook: ''                 // حط لينك صفحة الفيسبوك هنا وهيظهر لوحده
+  facebook: '',                // حط لينك صفحة الفيسبوك هنا وهيظهر لوحده
+  clarity: ''                  // كود إحصائيات الزوار (Project ID) من clarity.microsoft.com
 };
