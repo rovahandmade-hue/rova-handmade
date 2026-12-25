@@ -2,18 +2,18 @@
 <html lang="ar-EG" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>روفا: كل لينكاتنا</title>
-<meta name="claude:search" content="صفحة لينكات ROVA Handmade: واتساب وفيسبوك وإنستجرام وجروب تليجرام والموقع على الخريطة. Arabic link-in-bio page for a handmade gifts shop: paper gift tags strung on a gold thread that draws itself, forest green and ivory, with a photo of a wrapped gift.">
+<title>جنينة روفا</title>
+<meta name="claude:search" content="صفحة لينكات ROVA Handmade على شكل جنينة ورق مقصوص: واتساب وفيسبوك وإنستجرام وتليجرام والخريطة، وقسم لتقييم المحل على جوجل. Arabic link-in-bio page drawn as a colourful paper-cut garden: a big flower unfolds, a vine grows with scroll, a butterfly follows it, and tapping five buds makes them bloom.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="كل طرق التواصل مع روفا هاند ميد في مكان واحد: واتساب، فيسبوك، إنستجرام، تليجرام، والموقع على الخريطة.">
-<meta name="theme-color" content="#0e2e20">
+<meta name="description" content="كل طرق التواصل مع روفا هاند ميد في مكان واحد، وسيب لنا رأيك على جوجل.">
+<meta name="theme-color" content="#ffd2c2">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="ROVA Handmade">
-<meta property="og:title" content="خلّيك قريب من روفا">
+<meta property="og:title" content="جنينة روفا بتكبر بيكم">
 <meta property="og:description" content="واتساب، فيسبوك، إنستجرام، تليجرام، والموقع على الخريطة.">
 <meta property="og:url" content="https://rovahandmade-hue.github.io/rova-handmade/links/">
-<meta property="og:image" content="https://rovahandmade-hue.github.io/rova-handmade/assets/og.jpg">
+<meta property="og:image" content="https://rovahandmade-hue.github.io/rova-handmade/links/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
@@ -22,207 +22,282 @@
 @font-face{font-family:Plex;font-weight:700;font-display:swap;src:url(../assets/rova-bold.woff2) format("woff2")}
 @font-face{font-family:Plex;font-weight:400;font-display:swap;src:url(../assets/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:Plex;font-weight:400;font-display:swap;src:url(../assets/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2026}
-:root{color-scheme:dark;--green:#0e2e20;--ivory:#f6f2e9;--gold:#c9a465;--pad:max(5vw,18px);--ease:cubic-bezier(.2,.75,.2,1)}
+:root{color-scheme:light;--ink:#0e2e20;--sky:#ffd2c2;--deep:#0f4a35;--ivory:#fff6e8;--gold:#fbbb3c;--pink:#ff8fab;--coral:#f4603f;--blue:#8ccbf0;--lilac:#c2a9f2;--leaf:#8ecf7b;--stem:#2c8a57;
+ --out:cubic-bezier(.16,1,.3,1);--spring:cubic-bezier(.34,1.56,.64,1)}
+@supports(transition-timing-function:linear(0,1)){:root{--spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.300%,1.159,1.163,1.161,1.154 29.900%,1.129 32.800%,1.051 39.600%,1.017 43.100%,.991,.977 51%,.974 53.800%,.975 57.100%,.997 69.800%,1.003 76.900%,1.004 83.800%,1)}}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--green);color:var(--ivory);font:400 1.0625rem/1.65 Plex,Tahoma,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-h1,p,figure,ul{margin:0;padding:0}
-img,svg{display:block}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:400 1.0625rem/1.7 Plex,Tahoma,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,p,ul{margin:0;padding:0}
+h1,h2,b,button,.cta{font-family:Plex,Tahoma,sans-serif;font-weight:700}
+svg{display:block;overflow:visible}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-
-main{overflow:clip}
-figure{position:relative;height:clamp(180px,29svh,300px);overflow:hidden}
-figure img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
-.tear{position:absolute;inset:auto 0 -1px;height:28px}
-.tear:before,.tear:after{content:"";position:absolute;inset:0;background:var(--green);-webkit-mask:url(../assets/tear.svg) 0 0/1400px 100% repeat-x;mask:url(../assets/tear.svg) 0 0/1400px 100% repeat-x}
-.tear:before{background:#fffdf6;opacity:.6;transform:translate(18px,-4px)}
-.side{position:relative;padding:.4rem var(--pad) 2.2rem;isolation:isolate}
-.col{max-width:540px;margin:auto}
-header{display:grid;grid-template-columns:auto 1fr;gap:0 1.1rem;align-items:center}
-.logo{width:84px;height:auto}
-h1{font-size:clamp(1.75rem,7.6vw,3.1rem);line-height:1.25;text-wrap:balance}
-header p{color:#d5dccb;margin-top:.15rem;line-height:1.5}
-
-/* Paper gift tags on a gold thread */
-.tags{position:relative;list-style:none;display:grid;gap:14px;padding-top:26px}
-#thread{position:absolute;top:0;right:0;width:68px;z-index:-1;overflow:visible;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round}
-.tag{display:grid;grid-template-columns:30px 1fr 20px;align-items:center;gap:15px;min-height:78px;padding:8px 66px 8px 26px;position:relative;color:var(--green);transform-origin:calc(100% - 34px) 50%;rotate:var(--r,0deg)}
-.paper{position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,#e9e1cf,#f9f6ee 45%,#f3eddf);
- clip-path:polygon(0 3%,.6% 14%,0 24%,.9% 37%,.2% 49%,.8% 60%,0 71%,.7% 85%,.2% 97%,calc(100% - 20px) 100%,100% calc(100% - 22px),100% 22px,calc(100% - 20px) 0);
- -webkit-mask:radial-gradient(circle at calc(100% - 34px) 50%,#0000 6.500px,#000 7px);mask:radial-gradient(circle at calc(100% - 34px) 50%,#0000 6.500px,#000 7px)}
-.paper:after{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(101%);transition:transform .6s var(--ease)}
-.main .paper{background:linear-gradient(100deg,#bd9553,#d9b97f 50%,#c9a465)}
-.main .paper:after{background:var(--ivory)}
-.eye{position:absolute;right:23px;top:50%;width:22px;height:22px;margin-top:-11px;border:3px solid #a9864a;border-radius:50%}
-.main .eye{border-color:var(--green)}
-.eye:before{content:"";position:absolute;bottom:12px;left:7px;width:2px;height:36px;background:#a9864a}
-.main .eye:before{background:#7d5f2b}
-.tag>svg{width:30px;height:30px;transition:transform .5s var(--ease)}
-.tag b{display:block;font-size:1.3rem;line-height:1.35}
-.tag small{display:block;font-size:.97rem;line-height:1.4;color:#33503f;overflow-wrap:anywhere}
-.main small{color:#1c3a2b}
-.tag .go{width:20px;height:20px;transition:transform .4s var(--ease)}
-.soon .paper{background:linear-gradient(100deg,#a9b7a4,#bccab6 50%,#b2c0ac)}
-.soon .go{visibility:hidden}
-a.tag:active .paper:after{transform:none}
-@media(hover:hover){a.tag:hover .paper:after{transform:none}a.tag:hover .go{transform:translateX(-6px)}a.tag:hover>svg:not(.go){transform:rotate(-8deg) scale(1.1)}}
-
-footer{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;margin-right:-18px;padding-top:0}
-#bow{width:104px;height:auto;align-self:start;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;overflow:visible}
-.foot{display:grid;justify-items:start;gap:.3rem;padding-top:22px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+main{position:relative;overflow:clip}
 [hidden]{display:none!important}
-.foot a{display:inline-flex;align-items:center;min-height:44px;line-height:1.5;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:7px}
-.foot button{min-height:46px;padding:.3rem 1.3rem;border:1px solid #f6f2e980;border-radius:24px;background:none;color:inherit;font:700 1rem Plex,Tahoma,sans-serif;cursor:pointer;transition:background .3s,color .3s}
-.foot button:hover{background:var(--ivory);color:var(--green)}
-.branch{position:absolute;z-index:-2;color:#4b6b4d;pointer-events:none;width:clamp(120px,15vw,190px)}
-.branch svg{width:100%;height:auto;overflow:visible;transform-origin:50% 100%}
-.b1{left:-34px;bottom:-30px;rotate:24deg}
-.leaf-fall{position:absolute;z-index:-2;top:-4%;width:13px;height:13px;background:#6f8d66;border-radius:0 100% 0 100%;opacity:0}
-
-@media(max-width:350px){.tag{padding-left:14px;gap:10px}.logo{width:66px}.tag b{font-size:1.15rem}}
-@media(min-width:801px){
- main{display:grid;grid-template-columns:54fr 46fr;min-height:100vh}
- .side{display:grid;align-items:center;padding-block:1.6rem}
- .col{width:100%}
- figure{order:2;height:auto}
- figure img{position:sticky;top:0;height:100vh}
- .tear{inset:0 -1px 0 auto;width:28px;height:auto}
- .tear:before,.tear:after{-webkit-mask:url(../assets/tear-v.svg) 0 0/100% 1400px repeat-y;mask:url(../assets/tear-v.svg) 0 0/100% 1400px repeat-y}
- .tear:before{transform:translate(-4px,18px)}
- .logo{width:112px}header{gap:0 1.6rem}
- .tag{min-height:84px}
-}
-@media(prefers-reduced-motion:no-preference){
- figure img{animation:settle 2.2s var(--ease) both}
- .logo{animation:rise .9s .1s var(--ease) both}
- h1{animation:wipe .9s .2s var(--ease) both}
- header p{animation:rise .8s .4s var(--ease) both}
- #thread{animation:unroll 1.5s .35s cubic-bezier(.5,0,.3,1) both}
- .tags li{transform-origin:calc(100% - 34px) 50%;animation:swing 1.5s calc(.45s + var(--i)*.13s) both}
- #bow path{stroke-dasharray:1 1.05;animation:tie 1s 1.75s var(--ease) both}
- #bow path+path{animation:tie .5s 2.5s var(--ease) both}
- .foot{animation:rise .8s 1.3s var(--ease) both}
- .stem{stroke-dasharray:1;animation:tie 1.6s .8s var(--ease) both}
- .leaf{animation:grow .8s calc(1s + var(--i)*70ms) var(--ease) both}
- .branch svg{animation:sway 7s ease-in-out infinite alternate}
- .leaf-fall{animation:fall 15s linear infinite}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-@keyframes settle{from{transform:scale(1.18)}}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}}
-@keyframes wipe{from{clip-path:inset(0 0 100%);transform:translateY(.4em)}to{clip-path:inset(-20% -10%)}}
-@keyframes unroll{from{clip-path:inset(0 -9px 100%)}to{clip-path:inset(0 -9px -2%)}}
-@keyframes swing{0%{opacity:0;transform:rotate(-58deg);animation-timing-function:cubic-bezier(.3,0,.3,1)}38%{opacity:1;transform:rotate(5deg);animation-timing-function:ease-in-out}60%{transform:rotate(-2.4deg);animation-timing-function:ease-in-out}80%{transform:rotate(.9deg);animation-timing-function:ease-in-out}100%{transform:none}}
-@keyframes tie{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}
-@keyframes grow{from{transform:scale(0)}}
-@keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(2.2deg)}}
-@keyframes fall{0%{transform:none;opacity:0}8%{opacity:.6}50%{transform:translate(-44px,52vh) rotate(170deg)}90%{opacity:.6}100%{transform:translate(16px,108vh) rotate(330deg);opacity:0}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.900 9.900 0 0 0-8.500 15L2 22l5.100-1.400A9.900 9.900 0 1 0 12 2zm0 18.100c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.100 8.100 0 1 1 12 20.100zm4.500-6c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1c-.1.100-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300v-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300a3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700s1.900 2.900 4.500 4c1.700.7 2.300.8 3.200.6.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.2-.2-.5-.3z"/></symbol>
 <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.500 22v-8.500h2.900l.5-3.500h-3.400V7.800c0-1 .3-1.700 1.700-1.700H17V3a22 22 0 0 0-2.500-.1c-2.500 0-4.300 1.500-4.300 4.400V10H7.300v3.500h2.900V22z"/></symbol>
-<symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.700"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.100" fill="currentColor"/></symbol>
-<symbol id="i-tg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round" stroke-linecap="round" d="M21 4 2.800 11.200l5.700 2.200L18 7l-7 8 6.500 5zM8.500 13.400l.7 5.900 2.700-3.500"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round" d="M12 21.500s7-6.400 7-11.700a7 7 0 1 0-14 0c0 5.300 7 11.700 7 11.700z"/><circle cx="12" cy="9.800" r="2.500" fill="none" stroke="currentColor" stroke-width="1.700"/></symbol>
-<symbol id="i-go" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 12H4m6-6-6 6 6 6"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.900"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.200" fill="currentColor"/></symbol>
+<symbol id="i-tg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round" stroke-linecap="round" d="M21 4 2.800 11.200l5.700 2.200L18 7l-7 8 6.500 5zM8.500 13.400l.7 5.900 2.700-3.500"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round" d="M12 21.500s7-6.400 7-11.700a7 7 0 1 0-14 0c0 5.300 7 11.700 7 11.700z"/><circle cx="12" cy="9.800" r="2.500" fill="none" stroke="currentColor" stroke-width="1.900"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6-6 6 6 6"/></symbol>
 </svg>
-<main>
-<figure><img src="../assets/editorial-gifts.webp" width="700" height="700" alt="هدية ملفوفة بورق يدوي وشريط ساتان أخضر" fetchpriority="high"><span class="tear"></span></figure>
-<section class="side">
-  <div class="branch b1"></div>
-  <div class="col">
-    <header>
-      <img class="logo" src="../assets/logo.webp" width="382" height="480" alt="ROVA Handmade">
-      <div><h1>خلّيك قريب من روفا</h1><p>هدايا وديكور وخامات هاند ميد في بنها</p></div>
-    </header>
-    <nav aria-label="تواصل معنا"><ul class="tags" id="tags"></ul></nav>
-    <footer>
-      <svg id="bow" viewBox="0 0 104 96" aria-hidden="true"><path pathLength="1" d="M52 0C51 12 53 20 52 30C40 10 8 2 8 22C8 42 40 40 52 30C64 10 96 2 96 22C96 42 64 40 52 30"/><path pathLength="1" d="M52 30C46 52 34 64 26 90M52 30C58 52 72 60 80 84"/></svg>
-      <div class="foot">
-        <a id="opening" target="_blank" rel="noopener" href="https://rovahandmade-hue.github.io/rova-handmade/" hidden></a>
-        <button type="button" id="share">ابعت الصفحة لحد</button>
-      </div>
-    </footer>
+<main id="main">
+
+<style>
+.top{position:relative;background:var(--sky);padding:0 max(5vw,18px) 150px;isolation:isolate}
+.hero{text-align:center}
+.bloom{position:relative;width:min(100vw,440px);aspect-ratio:1;margin:-13% auto 0;cursor:pointer;border:0;background:none;padding:0;display:block;-webkit-user-select:none;user-select:none}
+.bloom svg{position:absolute;inset:0;width:100%;height:100%;will-change:transform}
+.core{position:absolute;inset:29.500%;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:0 5px 0 #0e2e2030}
+.core img{width:58%;height:auto;display:block}
+h1{font-size:clamp(2.35rem,10.4vw,4.2rem);line-height:1.2;text-wrap:balance;margin-top:.5rem}
+.hero p{font-size:1.15rem;max-width:26em;margin:.35rem auto 0}
+.drift{position:absolute;top:-30px;width:16px;height:22px;border-radius:70% 0 70% 0;z-index:-1;opacity:0}
+</style>
+<section class="top">
+  <div class="hero">
+    <button class="bloom" id="bloom" type="button" aria-label="وردة روفا، دوس عليها تلف"><span class="core"><img src="../assets/logo.webp" width="382" height="480" alt="ROVA Handmade"></span></button>
+    <div class="say"><h1>جنينة روفا بتكبر بيكم</h1><p>هدايا وديكور وخامات هاند ميد في بنها.</p></div>
   </div>
+
+  <style>
+  .links{position:relative;list-style:none;display:grid;gap:24px;padding:46px 0 26px;max-width:560px;margin:auto}
+  #vine{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+  .links li{width:calc(100% - 46px)}
+  .links li:nth-of-type(even){justify-self:end}
+  .card{--c:var(--gold);display:grid;grid-template-columns:74px 1fr 46px;align-items:center;gap:12px;min-height:100px;padding:10px 12px 10px 16px;background:var(--c);border-radius:50px 50px 14px 50px;box-shadow:0 6px 0 color-mix(in srgb,var(--c),#0e2e20 26%);transition:transform .5s var(--spring),box-shadow .3s}
+  li:nth-of-type(even) .card{border-radius:50px 50px 50px 14px}
+  .petals{position:relative;width:74px;height:74px;display:grid;place-items:center}
+  .petals>svg:first-child{position:absolute;inset:0;width:100%;height:100%;transition:transform 1s var(--out)}
+  .petals>svg:last-child{position:relative;width:30px;height:30px}
+  .card b{display:block;font-size:1.42rem;line-height:1.3}
+  .card small{display:block;font-size:1rem;line-height:1.45;overflow-wrap:anywhere}
+  .go{width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--ivory);display:grid;place-items:center}
+  .go svg{width:22px;height:22px;transition:transform .4s var(--out)}
+  .card:active{transform:translateY(5px);box-shadow:0 1px 0 color-mix(in srgb,var(--c),#0e2e20 26%)}
+  @media(hover:hover){.card:hover{transform:translateY(-4px) rotate(-.8deg)}.card:hover .petals>svg:first-child{transform:rotate(135deg)}.card:hover .go svg{transform:translateX(-4px)}}
+  @media(max-width:350px){.card{grid-template-columns:58px 1fr 40px;gap:8px}.petals{width:58px;height:58px}.go{width:40px;height:40px}.card b{font-size:1.2rem}}
+  .hills{position:absolute;inset:auto 0 -1px;width:100%;height:130px;z-index:-1}
+  </style>
+  <nav aria-label="تواصل معنا"><ul class="links" id="links"></ul></nav>
+  <svg class="hills" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true"><path fill="#c2a9f2" d="M0 60C180 0 360 10 560 52S980 70 1200 14V130H0Z"/><path fill="#8ecf7b" d="M0 84C220 104 380 30 640 48S1010 96 1200 58V130H0Z"/><path fill="#2c8a57" d="M0 78C200 60 420 116 660 92S1040 66 1200 96V130H0Z"/><path fill="#0f4a35" d="M0 118C260 84 480 98 700 118S1060 112 1200 104V130H0Z"/></svg>
 </section>
+
+<style>
+.rate{position:relative;background:var(--deep);color:var(--ivory);text-align:center;padding:26px max(5vw,18px) 40px;isolation:isolate}
+.rate :focus-visible{outline-color:var(--gold)}
+h2{font-size:clamp(2.3rem,10vw,4.6rem);line-height:1.22;text-wrap:balance}
+.rate>p{max-width:34em;margin:.6rem auto 0;font-size:1.13rem}
+.bed{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:560px;margin:1.1rem auto 0;direction:rtl}
+.bed button{border:0;background:none;padding:0;cursor:pointer;color:inherit;transform-origin:50% 100%;transition:transform .6s var(--spring)}
+.bed svg{width:100%;height:auto}
+.bed .head{transform-origin:0 0;transform:scale(.36);transition:transform .9s var(--spring)}
+.bed .head .p{transition:transform 1s var(--out);transform:rotate(-50deg)}
+.bed .eye{transform:scale(0);transition:transform .7s .12s var(--spring)}
+.bed .on .head,.bed .on .head .p,.bed .on .eye{transform:none}
+.bed button:active{transform:scale(.93)}
+.soil{height:12px;max-width:560px;margin:-4px auto 0;border-radius:8px;background:#0a3525}
+#msg{min-height:1.7em;margin-top:.7rem;font-size:1.13rem}
+.cta{position:relative;display:flex;align-items:center;justify-content:center;gap:.7rem;width:min(100%,440px);min-height:74px;margin:.8rem auto 0;padding:.6rem 1.4rem;border-radius:40px;background:var(--gold);color:var(--ink);font-size:clamp(1.25rem,5.4vw,1.5rem);line-height:1.3;box-shadow:0 7px 0 #b97e12;transition:transform .4s var(--spring),box-shadow .2s}
+.cta svg{width:26px;height:26px;flex:none}
+.cta:active{transform:translateY(6px);box-shadow:0 1px 0 #b97e12}
+@media(hover:hover){.cta:hover{transform:translateY(-3px)}}
+.share{margin-top:3rem;display:grid;justify-items:center;gap:.7rem}
+.share p{font-size:1.13rem}
+.share button{min-height:56px;padding:.4rem 1.8rem;border-radius:30px;border:2px solid var(--pink);background:none;color:var(--ivory);font-size:1.12rem;cursor:pointer;transition:background .3s,color .3s}
+.share button:hover{background:var(--pink);color:var(--ink)}
+.rate footer{margin-top:2.6rem;font-size:.95rem;color:#c8dccb}
+.bit{position:absolute;width:14px;height:20px;border-radius:70% 0 70% 0;pointer-events:none;z-index:3}
+
+#fly{position:absolute;top:0;left:0;width:50px;height:44px;margin:-34px 0 0 -25px;z-index:4;pointer-events:none;will-change:transform}
+#fly .wing{transform-origin:0 0}
+
+@media(min-width:901px){
+ .top{display:grid;grid-template-columns:1.05fr 1fr;gap:3vw;padding-bottom:170px}
+ .hero{position:sticky;top:0;align-self:start;height:100vh;max-height:900px;display:grid;align-content:center;justify-items:center}
+ .bloom{width:min(40vw,62vh,560px);margin:0}
+ .links{padding-top:9vh;gap:28px;margin-inline:0}
+ .card{min-height:112px}
+ .rate{padding-block:40px 50px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .bloom .pt{animation:open 1.5s calc(var(--d)*1ms) var(--spring) both}
+ .core{animation:open 1s .05s var(--spring) both}
+ .turn{animation:turn 80s linear infinite}.turn.back{animation-direction:reverse;animation-duration:110s}
+ h1{animation:rise 1.1s .55s var(--out) both}.hero p{animation:rise 1.1s .7s var(--out) both}
+ .js .links li{transition:transform 1.15s var(--spring),opacity .35s;transform-origin:0 50%}
+ .js .links li:nth-of-type(even){transform-origin:100% 50%}
+ .js .links li:not(.on){transform:scale(.3) rotate(9deg);opacity:0}
+ .js .links li:nth-of-type(even):not(.on){transform:scale(.3) rotate(-9deg)}
+ .js .links li:not(.on) .petals>svg:first-child{transform:rotate(-200deg) scale(.2)}
+ .vleaf{transition:transform .9s var(--spring)}.vleaf:not(.on){transform:scale(0)}
+ .drift{animation:drift 14s linear infinite}
+ .js .bed:not(.up) button{transform:translateY(60%) scale(.2)}
+ .js .bed button{transition-delay:calc(var(--i)*80ms)}.js .bed.up.set button{transition-delay:0s}
+ .bed.set button:not(.on) svg{animation:nod 3s calc(var(--i)*-.6s) ease-in-out infinite alternate;transform-origin:50% 100%}
+ #fly .wing{animation:flap .34s ease-in-out infinite alternate}#fly .l{animation-name:flap2}
+ #fly.rest .wing{animation-duration:1.5s}
+ .cta.go-now{animation:pop .9s var(--spring)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.drift{display:none}}
+@keyframes open{from{transform:scale(0) rotate(-70deg)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}}
+@keyframes nod{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.28)}}
+@keyframes flap2{from{transform:scaleX(-1)}to{transform:scaleX(-.28)}}
+@keyframes pop{from{scale:.9}to{scale:1}}
+@keyframes drift{0%{transform:none;opacity:0}7%{opacity:1}50%{transform:translate(-60px,48vh) rotate(200deg)}88%{opacity:1}100%{transform:translate(30px,98vh) rotate(420deg);opacity:0}}
+</style>
+<section class="rate" id="rate">
+  <h2>كل تقييم بيزرع وردة</h2>
+  <p>إحنا مشروع لسه بيكبر، ورأيك على جوجل هو اللي بيخلّي ناس جديدة تلاقينا وتطمن لنا. احكي تجربتك بصراحة، كلمتين منك بيفرقوا معانا جدًا.</p>
+  <div class="bed" id="bed" role="group" aria-label="تقييمك من واحد لخمسة"></div>
+  <div class="soil"></div>
+  <p id="msg" aria-live="polite">دوس على الورد وفتّحه</p>
+  <a class="cta" id="cta" target="_blank" rel="noopener"><span>اكتب رأيك على جوجل</span><svg aria-hidden="true"><use href="#i-go"/></svg></a>
+  <div class="share">
+    <p>تعرف حد بيحب الهاند ميد؟</p>
+    <button type="button" id="share">ابعت له جنينة روفا</button>
+  </div>
+  <footer>ROVA HANDMADE، كورنيش النيل، بنها</footer>
+</section>
+
+<svg id="fly" viewBox="-25 -26 50 44" aria-hidden="true"><g id="tilt"><g class="wing r"><path fill="#f4603f" d="M0-2C6-24 26-26 23-10 22-2 10 1 0 0Z"/><path fill="#fbbb3c" d="M0 0C10 0 20 4 15 12 10 18 2 10 0 2Z"/><circle cx="15" cy="-12" r="3" fill="#fff6e8"/></g><g class="wing l" transform="scale(-1 1)"><path fill="#f4603f" d="M0-2C6-24 26-26 23-10 22-2 10 1 0 0Z"/><path fill="#fbbb3c" d="M0 0C10 0 20 4 15 12 10 18 2 10 0 2Z"/><circle cx="15" cy="-12" r="3" fill="#fff6e8"/></g><path stroke="#0e2e20" stroke-width="3" stroke-linecap="round" d="M0-6V9"/><path stroke="#0e2e20" stroke-width="1.300" fill="none" stroke-linecap="round" d="M0-7C-2-12-5-14-7-14M0-7C2-12 5-14 7-14"/></g></svg>
 </main>
+
 <script src="../settings.js"></script>
 <script>
 {
-  const S = window.ROVA, $ = s => document.querySelector(s), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const NS = 'http://www.w3.org/2000/svg';
-  const user = u => '@' + (u.split('?')[0].replace(/\/+$/, '').split('/').pop() || '');
+  const S = window.ROVA, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  document.documentElement.classList.add('js');
 
-  /* البطاقات: اللينكات كلها بتيجي من settings.js. اللي من غير لينك بيستخبى، إلا لو ليه كلمة soon */
-  const links = [
-    { icon: 'wa', name: 'واتساب', sub: S.phone, main: true, url: 'https://wa.me/2' + S.phone.replace(/\D/g, '') + '?text=' + encodeURIComponent('أهلًا روفا، حابب أعرف أكتر.') },
-    { icon: 'fb', name: 'فيسبوك', sub: 'صفحة روفا', url: S.facebook, soon: S.preview && 'مستنيين لينك الصفحة' },
-    { icon: 'ig', name: 'إنستجرام', sub: S.instagram && user(S.instagram), url: S.instagram },
-    { icon: 'tg', name: 'جروب تليجرام', sub: 'انضم لجروب روفا', url: S.telegram, soon: 'قريبًا' },
-    { icon: 'pin', name: 'موقعنا', sub: 'افتح المحل على الخريطة', url: S.map }
-  ].filter(l => l.url || l.soon);
-  const icon = (id, cls) => { const s = document.createElementNS(NS, 'svg'), u = document.createElementNS(NS, 'use'); s.setAttribute('aria-hidden', 'true'); if (cls) s.setAttribute('class', cls); u.setAttribute('href', '#i-' + id); s.append(u); return s };
-  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e };
-  const list = $('#tags');
-  const tags = links.map((l, i) => {
-    const li = el('li'), t = el(l.url ? 'a' : 'div', 'tag' + (l.main ? ' main' : '') + (l.url ? '' : ' soon')), words = el('span'), sub = el('small'), bdi = el('bdi', '', l.url ? l.sub : l.soon);
-    if (l.url) { t.href = l.url; t.target = '_blank'; t.rel = 'noopener' }
-    sub.append(bdi); words.append(el('b', '', l.name), sub);
-    t.append(el('i', 'paper'), el('i', 'eye'), icon(l.icon), words, icon('go', 'go'));
-    li.style.setProperty('--i', i); li.append(t); list.append(li);
-    return t;
+  /* بتلة ورق: لون، ونصها التاني أغمق كأنها متنية */
+  const petal = (len, w, fill, d) => {
+    const half = `M0 0C${w} ${-len * .2} ${w * 1.15} ${-len * .98} 0 ${-len}`;
+    return `<g class="pt" style="--d:${d}"><path fill="${fill}" d="${half}C${-w * 1.15} ${-len * .98} ${-w} ${-len * .2} 0 0Z"/><path fill="#0e2e20" opacity=".1" d="${half}Z"/></g>`;
+  };
+  const ring = (n, len, w, fill, base, step, off = 0) => Array.from({ length: n }, (_, i) => `<g transform="rotate(${(i * 360 / n + off).toFixed(1)})">${petal(len, w, fill, base + i * step)}</g>`).join('');
+
+  /* الوردة الكبيرة */
+  const bloom = $('#bloom'), layers = [[12, 98, 27, '#ff8fab', 260, 38, 0], [12, 78, 21, '#fbbb3c', 170, 32, 15], [10, 60, 18, '#f4603f', 90, 28, 0]];
+  bloom.insertAdjacentHTML('afterbegin', layers.map((l, i) => `<svg viewBox="-100 -100 200 200" aria-hidden="true"><g class="turn${i % 2 ? ' back' : ''}">${ring(...l)}</g></svg>`).join(''));
+  const discs = $$('#bloom>svg'); let spin = 0, spinTo = 0;
+  bloom.onclick = () => { spinTo += 120; burst(bloom, 14); wake() };
+
+  /* الكروت: اللينكات من settings.js */
+  const user = u => '@' + u.split('?')[0].replace(/\/+$/, '').split('/').pop();
+  const data = [
+    ['wa', 'واتساب', S.phone, 'https://wa.me/2' + S.phone.replace(/\D/g, '') + '?text=' + encodeURIComponent('أهلًا روفا، حابب أعرف أكتر.'), 'leaf'],
+    ['ig', 'إنستجرام', S.instagram && user(S.instagram), S.instagram, 'pink'],
+    ['fb', 'فيسبوك', 'صفحة روفا', S.facebook, 'blue'],
+    ['tg', 'تليجرام', 'مجتمع روفا', S.telegram, 'lilac'],
+    ['pin', 'مكاننا', 'كورنيش النيل، بنها', S.map, 'gold']
+  ].filter(d => d[3]);
+  const list = $('#links');
+  for (const [icon, name, sub, url, color] of data) {
+    const li = document.createElement('li');
+    li.innerHTML = `<a class="card" target="_blank" rel="noopener" style="--c:var(--${color})"><span class="petals"><svg viewBox="-50 -50 100 100" aria-hidden="true">${ring(8, 49, 17, '#fff6e8', 0, 0)}<circle r="27" fill="#fff6e8"/></svg><svg aria-hidden="true"><use href="#i-${icon}"/></svg></span><span><b></b><small><bdi></bdi></small></span><span class="go"><svg aria-hidden="true"><use href="#i-go"/></svg></span></a>`;
+    li.firstChild.href = url; li.querySelector('b').textContent = name; li.querySelector('bdi').textContent = sub;
+    list.append(li);
+  }
+
+  /* الساق: بتعدي في الفراغ اللي جنب كل كارت وبتكبر مع التمرير */
+  const NS = 'http://www.w3.org/2000/svg', vine = document.createElementNS(NS, 'svg');
+  vine.id = 'vine'; vine.setAttribute('aria-hidden', 'true'); list.prepend(vine);
+  let path, total = 0, table = [], leaves = [], box = { top: 0, left: 0, h: 1 }, perch = { x: 0, y: 0 }, start = perch;
+  const at = e => { let x = 0, y = 0, n = e; while (n && n !== $('#main')) { x += n.offsetLeft; y += n.offsetTop; n = n.offsetParent } return { x, y } };
+  function grow() {
+    const w = list.offsetWidth, h = list.offsetHeight, items = $$('#links li'), pts = [[w / 2, -6]];
+    items.forEach((li, i) => pts.push([i % 2 ? w - 17 : 17, li.offsetTop + li.offsetHeight / 2]));
+    pts.push([w / 2, h + 60]);
+    const d = pts.slice(1).reduce((s, [x, y], i) => { const [a, b] = pts[i], m = (y - b) * .5; return s + `C${a} ${b + m} ${x} ${y - m} ${x} ${y}` }, `M${pts[0]}`);
+    vine.innerHTML = `<path d="${d}" fill="none" stroke="#2c8a57" stroke-width="7" stroke-linecap="round"/>`;
+    path = vine.firstChild; total = path.getTotalLength(); path.style.strokeDasharray = total + ' ' + total;
+    table = Array.from({ length: 121 }, (_, i) => { const p = path.getPointAtLength(total * i / 120); return [p.x, p.y] });
+    leaves = [];
+    pts.slice(1, -1).forEach(([x, y], i) => [-26, 20].forEach((dy, k) => {
+      const g = document.createElementNS(NS, 'g'), side = (i % 2 ? -1 : 1) * (k ? -1 : 1);
+      g.setAttribute('transform', `translate(${x} ${y + dy}) rotate(${side * 52})`);
+      g.innerHTML = `<g class="vleaf"><path fill="#2c8a57" d="M0 0C15-9 14-30 0-38-14-30-15-9 0 0Z"/><path fill="#8ecf7b" d="M0 0C15-9 14-30 0-38Z"/></g>`;
+      vine.append(g); leaves.push([g.firstChild, y + dy]);
+    }));
+    const o = at(list), c = at(cta); box = { top: o.y, left: o.x, h: h + 60 };
+    const t = at($('h1')); start = { x: t.x + 26, y: t.y - 4 }; perch = { x: c.x + cta.offsetWidth * .07, y: c.y + 12 }; wake();
+  }
+
+  /* حلقة حركة واحدة: الساق والفراشة ولفة الوردة، وبتقف لما كل حاجة تهدى */
+  const cta = $('#cta'), fly = $('#fly'), tilt = $('#tilt');
+  cta.href = S.review || S.map;
+  let grown = calm ? 1 : 0, f = null, raf = 0, prev = 0;
+  function frame(now) {
+    const k = 1 - Math.exp(-Math.min(50, now - (prev || now - 16)) / 170); prev = now;
+    const h = innerHeight, y = scrollY, end = document.documentElement.scrollHeight - h - y;
+    const goal = calm ? 1 : clamp((y + h * .84 - box.top) / box.h);
+    grown += (goal - grown) * k; spin += (spinTo - spin) * k;
+    path.style.strokeDashoffset = total * (1 - grown);
+    const tip = table[Math.round(grown * 120)][1]; leaves.forEach(([l, ly]) => l.classList.toggle('on', tip > ly));
+    discs.forEach((d, i) => d.style.transform = `rotate(${(i % 2 ? -1 : 1) * (spin + (calm ? 0 : y * .045))}deg)`);
+    const look = clamp((y + h * .55 - box.top) / box.h), home = y + h * .9 > perch.y || end < 40;
+    const p = table[Math.round(look * 120)], to = home || calm ? perch : y < 30 ? start : { x: box.left + p[0], y: Math.max(box.top + p[1], y + 60) };
+    f ||= { x: to.x + (calm ? 0 : 160), y: to.y - (calm ? 0 : 90) };
+    const dx = to.x - f.x, dy = to.y - f.y, far = Math.hypot(dx, dy); f.x += dx * k * .55; f.y += dy * k * .55;
+    const bob = calm ? 0 : Math.sin(now / 420) * Math.min(6, far * .2 + (home ? 0 : 3));
+    fly.style.transform = `translate(${f.x.toFixed(1)}px,${(f.y + bob).toFixed(1)}px)`;
+    tilt.setAttribute('transform', `rotate(${clamp(dx * .25, -28, 28).toFixed(1)})`);
+    const rest = home && far < 2; fly.classList.toggle('rest', rest);
+    raf = !calm && !(rest && Math.abs(goal - grown) < .001 && Math.abs(spinTo - spin) < .1) && !document.hidden ? requestAnimationFrame(frame) : 0;
+  }
+  const wake = () => { if (!raf && path) { prev = 0; raf = requestAnimationFrame(frame) } };
+  addEventListener('scroll', wake, { passive: true }); addEventListener('visibilitychange', wake);
+
+  /* حوض الورد: كل تقييم بيفتّح ورده */
+  const bed = $('#bed'), msg = $('#msg'), tint = ['#ff8fab', '#fbbb3c', '#8ccbf0', '#f4603f', '#c2a9f2'];
+  const words = ['شكرًا لصراحتك، قول لنا نتحسن إزاي', 'شكرًا، رأيك هيخلينا أحسن', 'حلو، قول لنا إيه اللي ناقص', 'تسلم! كمّلها بكلمتين على جوجل', 'نوّرت الجنينة! كمّلها بكلمتين على جوجل'];
+  const hs = [96, 78, 100, 82, 94];
+  tint.forEach((c, i) => {
+    const b = document.createElement('button'), y = 118 - hs[i]; b.type = 'button'; b.style.setProperty('--i', i);
+    b.setAttribute('aria-label', `${i + 1} من 5`); b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = `<svg viewBox="-36 -20 72 142" aria-hidden="true"><path d="M0 122C${i % 2 ? 7 : -7} 90 ${i % 2 ? -5 : 5} ${y + 40} 0 ${y}" fill="none" stroke="#8ecf7b" stroke-width="4.500" stroke-linecap="round"/><g transform="translate(0 106) rotate(${i % 2 ? 55 : -55})"><path fill="#8ecf7b" d="M0 0C10-6 9-22 0-28-9-22-10-6 0 0Z"/></g><g transform="translate(0 ${y})"><g class="head"><g class="p">${ring(8, 33, 12, c, 0, 0)}</g><circle class="eye" r="9.500" fill="${i === 1 ? '#f4603f' : '#fff6e8'}"/></g></g></svg>`;
+    b.onclick = () => {
+      [...bed.children].forEach((o, n) => { setTimeout(() => o.classList.toggle('on', n <= i), calm || n > i ? 0 : n * 70); o.setAttribute('aria-pressed', String(n === i)) });
+      msg.textContent = words[i]; burst(b, 6 + i * 3);
+      cta.classList.remove('go-now'); void cta.offsetWidth; cta.classList.add('go-now');
+    };
+    bed.append(b);
   });
 
-  /* الخيط الدهبي: بيعدي في خرم كل بطاقة وينزل للفيونكة */
-  const svg = document.createElementNS(NS, 'svg'), path = document.createElementNS(NS, 'path');
-  svg.id = 'thread'; svg.setAttribute('aria-hidden', 'true'); svg.append(path); list.prepend(svg);
-  const thread = () => {
-    const h = list.offsetHeight, ys = [0, ...tags.map(t => t.parentElement.offsetTop + t.offsetHeight / 2), h];
-    svg.setAttribute('height', h);
-    path.setAttribute('d', 'M34 0' + ys.slice(1).map((y, i) => { const a = ys[i], d = (y - a) / 3, b = (i % 2 ? 1 : -1) * 7; return `C${34 + b} ${a + d} ${34 + b} ${y - d} 34 ${y}` }).join(''));
-  };
-  const ro = new ResizeObserver(thread); ro.observe(list);
-
-  /* البطاقات بتتهز بخفة مع التمرير واللمس زي ورق متعلق بجد */
-  if (!calm) {
-    const sw = tags.map(() => ({ a: 0, v: 0 })); let run = false, last = scrollY;
-    const step = () => {
-      let busy = false;
-      sw.forEach((s, i) => { s.v = (s.v - s.a * .045) * .93; s.a += s.v; if (Math.abs(s.a) + Math.abs(s.v) > .01) busy = true; else s.a = s.v = 0; tags[i].style.setProperty('--r', s.a.toFixed(3) + 'deg') });
-      run = busy; if (busy) requestAnimationFrame(step);
-    };
-    const kick = (i, f) => { sw[i].v += f; if (!run) { run = true; requestAnimationFrame(step) } };
-    addEventListener('scroll', () => { const d = scrollY - last; last = scrollY; const f = Math.max(-.12, Math.min(.12, d * .006)); sw.forEach((s, i) => { if (Math.abs(s.a) < 1.6) kick(i, f * (1 + i * .12)) }) }, { passive: true });
-    tags.forEach((t, i) => t.addEventListener('pointerenter', () => kick(i, .22)));
-    for (const [x, w] of [['8%', -2], ['46%', -8], ['88%', -12]]) { const l = el('span', 'leaf-fall'); l.style.cssText = `right:${x};animation-delay:${w}s`; $('.side').append(l) }
-  }
-
-  /* غصن مرسوم */
-  {
-    const n = 8, stem = t => [60 + 26 * Math.sin(t * 2.6), 300 - 285 * t]; let out = '';
-    for (let i = 0; i < n; i++) for (const side of [-1, 1]) {
-      const t = .12 + .84 * (i + (side > 0 ? .45 : 0)) / n, [x, y] = stem(t), len = 58 * (1 - t * .5), a = side * (52 - 20 * t) + 12 * Math.cos(t * 2.6);
-      out += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)})"><path class="leaf" style="--i:${i * 2 + (side > 0)}" d="M0 0C${len * .3} ${-len * .3} ${len * .24} ${-len * .75} 0 ${-len}C${-len * .24} ${-len * .75} ${-len * .3} ${-len * .3} 0 0" fill="currentColor"/></g>`;
+  /* بتلات بتتناثر */
+  function burst(el, n) {
+    if (calm || !el.animate) return;
+    const m = $('#main').getBoundingClientRect(), r = el.getBoundingClientRect(), x = r.left - m.left + r.width / 2, y = r.top - m.top + r.height * .4;
+    for (let i = 0; i < n; i++) {
+      const s = document.createElement('i'), a = Math.random() * 6.28, d = 60 + Math.random() * 120; s.className = 'bit';
+      s.style.cssText = `left:${x}px;top:${y}px;background:${tint[i % 5]}`; $('#main').append(s);
+      const ex = Math.cos(a) * d, ey = Math.sin(a) * d - 60;
+      s.animate([{ transform: 'scale(.2)', opacity: 1, easing: 'cubic-bezier(.1,.8,.3,1)' }, { transform: `translate(${ex}px,${ey}px) rotate(${a * 60}deg)`, opacity: 1, offset: .4, easing: 'ease-in' }, { transform: `translate(${ex * 1.2}px,${ey + 190}px) rotate(${a * 160}deg)`, opacity: 0 }], { duration: 1500 + Math.random() * 700 }).onfinish = () => s.remove();
     }
-    const line = Array.from({ length: 21 }, (_, k) => stem(k / 20).map(v => v.toFixed(1)).join(' ')).join('L');
-    $('.branch').innerHTML = `<svg viewBox="0 0 150 300" aria-hidden="true"><path class="stem" pathLength="1" d="M${line}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>${out}</svg>`;
   }
+  if (!calm) [['8%', -1, 0], ['30%', -9, 4], ['52%', -5, 1], ['74%', -12, 2], ['92%', -7, 3]].forEach(([r, w, c]) => { const l = document.createElement('i'); l.className = 'drift'; l.style.cssText = `right:${r};animation-delay:${w}s;background:${c === 0 ? '#fff6e8' : tint[c]}`; $('.top').append(l) });
 
-  /* سطر الافتتاح: بيختفي لوحده بعد يوم الافتتاح */
-  if (S.openingDate) {
-    const at = new Date(`${S.openingDate}T${S.openingTime || '00:00'}:00+02:00`), end = +new Date(`${S.openingDate}T00:00:00+02:00`) + 864e5;
-    const say = o => new Intl.DateTimeFormat('ar-EG-u-nu-latn', { timeZone: 'Africa/Cairo', ...o }).format(at);
-    if (Date.now() < end) { const o = $('#opening'); o.hidden = false; o.textContent = `الافتتاح الكبير: ${say({ weekday: 'long' })} ${say({ day: 'numeric', month: 'long' })}` + (S.openingTime ? `، الساعة ${say({ hour: 'numeric', ...(/:00$/.test(S.openingTime) ? {} : { minute: '2-digit' }) })}` : '') }
-  }
+  /* ظهور */
+  const seen = new IntersectionObserver(es => es.filter(e => e.isIntersecting).forEach((e, i) => { seen.unobserve(e.target); setTimeout(() => e.target.classList.add(e.target === bed ? 'up' : 'on'), i * 130 + (scrollY < 10 ? 650 : 0)); if (e.target === bed) setTimeout(() => bed.classList.add('set'), 1500) }), { rootMargin: '0px 0px -7% 0px' });
+  $$('#links li').forEach(e => seen.observe(e)); seen.observe(bed);
 
-  /* مشاركة الصفحة */
+  const ro = new ResizeObserver(grow); ro.observe(list); ro.observe($('#main'));
+
+  /* مشاركة */
   const url = 'https://rovahandmade-hue.github.io/rova-handmade/links/', share = $('#share');
   share.onclick = async () => {
-    try { if (navigator.share) return await navigator.share({ title: 'ROVA Handmade', text: 'كل لينكات روفا في مكان واحد', url }) } catch (e) { if (e.name === 'AbortError') return }
-    let done = true; try { await navigator.clipboard.writeText(url) } catch (e) { done = false }
-    share.textContent = done ? 'اللينك اتنسخ' : 'انسخ اللينك من شريط العنوان'; setTimeout(() => share.textContent = 'ابعت الصفحة لحد', 2500);
+    try { if (navigator.share) return await navigator.share({ title: 'ROVA Handmade', text: 'بص على جنينة روفا', url }) } catch (e) { if (e.name === 'AbortError') return }
+    let ok = true; try { await navigator.clipboard.writeText(url) } catch (e) { ok = false }
+    share.textContent = ok ? 'اللينك اتنسخ' : 'انسخ اللينك من شريط العنوان'; setTimeout(() => share.textContent = 'ابعت له جنينة روفا', 2500);
   };
 }
 </script>
