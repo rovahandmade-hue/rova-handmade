@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نتيجة إعلان روفا</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e2e20">
+<link rel="icon" href="../assets/icon-32.png">
+<style>
+@font-face{font-family:Plex;font-weight:700;src:url(../assets/rova-bold.woff2) format("woff2")}
+@font-face{font-family:Plex;font-weight:400;src:url(../assets/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Plex;font-weight:400;src:url(../assets/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2026}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f2e9;color:#0e2e20;font:400 1.0625rem/1.7 Plex,Tahoma,sans-serif}
+header{background:#0e2e20;color:#f6f2e9;padding:28px 20px 32px}
+header>div,main{max-width:560px;margin:auto}
+h1{font-size:1.25rem;margin:0 0 20px}
+h2{font-size:1.15rem;margin:32px 0 4px}
+.big{font-size:4.5rem;font-weight:700;line-height:1.1}
+.pair{display:flex;gap:32px;margin-top:20px}
+.pair b{display:block;font-size:2.1rem;line-height:1.3}
+main{padding:0 20px 40px}
+dl{margin:0}
+dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #d9d3c3}
+dt,dd{margin:0}dd{font-weight:700;font-variant-numeric:tabular-nums}
+button{font:700 1rem Plex,Tahoma,sans-serif;min-height:48px;padding:0 24px;margin-top:28px;border:0;border-radius:24px;background:#0e2e20;color:#f6f2e9;cursor:pointer}
+button:disabled{opacity:.55}
+:focus-visible{outline:3px solid #8a6a32;outline-offset:3px}
+p{margin:12px 0 0}.note{font-size:.95rem;color:#3f4f43}
+</style>
+</head>
+<body>
+<header><div>
+  <h1>نتيجة إعلان الافتتاح</h1>
+  <div class="big" data-n="people">…</div>
+  <div>شخص دخل من الإعلان</div>
+  <div class="pair"><div><b data-n="act">…</b>اتفاعلوا</div><div><b id="rate">…</b>نسبة التفاعل</div><div><b data-n="visits">…</b>زيارة</div></div>
+</div></header>
+<main>
+  <h2>عملوا إيه؟</h2>
+  <dl>
+    <div><dt>ضغطوا واتساب</dt><dd data-n="wa">…</dd></div>
+    <div><dt>سألوا عن هدية بالاسم</dt><dd data-n="gift">…</dd></div>
+    <div><dt>فتحوا الموقع على الخريطة</dt><dd data-n="map">…</dd></div>
+    <div><dt>ضغطوا اتصال</dt><dd data-n="tel">…</dd></div>
+    <div><dt>حفظوا ميعاد الافتتاح</dt><dd data-n="cal">…</dd></div>
+    <div><dt>فتحوا فيسبوك أو إنستجرام</dt><dd data-n="social">…</dd></div>
+  </dl>
+  <h2>ناس جديدة من الإعلان كل يوم</h2>
+  <dl id="days"></dl>
+  <h2>من غير الإعلان</h2>
+  <dl>
+    <div><dt>دخلوا</dt><dd data-o="people">…</dd></div>
+    <div><dt>اتفاعلوا</dt><dd data-o="act">…</dd></div>
+  </dl>
+  <button type="button" id="again">حدّث الأرقام</button>
+  <p id="state" role="status"></p>
+  <p class="note">التفاعل يعني الشخص ضغط أي زرار أو كتب اسم على البطاقة. كل موبايل بيتحسب مرة واحدة، والموبايل اللي فاتح الصفحة دي مش بيتحسب.</p>
+</main>
+<script>
+{
+  try { localStorage.setItem('rovaOwner', '1') } catch { }
+  const src = new URLSearchParams(location.search).get('src') === 'test' ? 'test' : 'ad';
+  const API = 'https://abacus.jasoncameron.dev/get/rova-opening-2026/';
+  const $ = s => document.querySelector(s), again = $('#again');
+  const fmt = n => n === null ? '؟' : n.toLocaleString('en');
+  async function get(key) {
+    try {
+      const r = await fetch(API + key, { cache: 'no-store', credentials: 'omit' });
+      if (r.status === 404) return 0;
+      return r.ok ? (await r.json()).value : null;
+    } catch { return null }
+  }
+  const cairo = o => new Intl.DateTimeFormat(o.weekday ? 'ar-EG-u-nu-latn' : 'en-CA', { timeZone: 'Africa/Cairo', ...o });
+  const days = [...Array(7)].map((_, i) => {
+    const d = new Date(Date.now() - i * 864e5), row = document.createElement('div'), t = document.createElement('dt'), v = document.createElement('dd');
+    t.textContent = i ? cairo({ weekday: 'long', day: 'numeric', month: 'long' }).format(d) : 'النهارده';
+    v.textContent = '…'; row.append(t, v); $('#days').append(row);
+    return [v, src + '-day-' + cairo({ year: 'numeric', month: '2-digit', day: '2-digit' }).format(d)];
+  });
+  async function load() {
+    again.disabled = true; $('#state').textContent = 'بنجيب الأرقام…';
+    const jobs = [...document.querySelectorAll('[data-n]')].map(e => [e, src + '-' + e.dataset.n])
+      .concat([...document.querySelectorAll('[data-o]')].map(e => [e, 'other-' + e.dataset.o]), days);
+    const got = {};
+    await Promise.all(jobs.map(async ([e, k]) => { got[k] = await get(k); e.textContent = fmt(got[k]) }));
+    const p = got[src + '-people'], a = got[src + '-act'];
+    $('#rate').textContent = p === null || a === null ? '؟' : p ? Math.round(100 * a / p) + '%' : '0%';
+    $('#state').textContent = Object.values(got).includes(null) ? 'فيه أرقام ما وصلتش. استنى شوية وحدّث تاني.' : 'آخر تحديث ' + new Date().toLocaleTimeString('ar-EG-u-nu-latn', { hour: 'numeric', minute: '2-digit' });
+    setTimeout(() => again.disabled = false, 11000);
+  }
+  again.onclick = load; load();
+}
+</script>
+</body>
+</html>
