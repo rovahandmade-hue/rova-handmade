@@ -45,18 +45,23 @@ p{margin:12px 0 0}.note{font-size:.95rem;color:#3f4f43}
     <div><dt>فتحوا الموقع على الخريطة</dt><dd data-n="map">…</dd></div>
     <div><dt>ضغطوا اتصال</dt><dd data-n="tel">…</dd></div>
     <div><dt>حفظوا ميعاد الافتتاح</dt><dd data-n="cal">…</dd></div>
-    <div><dt>فتحوا فيسبوك أو إنستجرام</dt><dd data-n="social">…</dd></div>
+    <div><dt>سابوا قلب</dt><dd data-n="heart">…</dd></div>
+    <div><dt>كتبوا اسمهم</dt><dd data-n="name">…</dd></div>
+    <div><dt>ضغطوا مشاركة الخبر</dt><dd data-n="share">…</dd></div>
+    <div><dt>فتحوا الفيسبوك</dt><dd data-n="fb">…</dd></div>
+    <div><dt>فتحوا الإنستجرام</dt><dd data-n="ig">…</dd></div>
   </dl>
   <h2>ناس جديدة من الإعلان كل يوم</h2>
   <dl id="days"></dl>
   <h2>من غير الإعلان</h2>
   <dl>
-    <div><dt>دخلوا</dt><dd data-o="people">…</dd></div>
-    <div><dt>اتفاعلوا</dt><dd data-o="act">…</dd></div>
+    <div><dt>دخلوا من مشاركة حد من صحابهم</dt><dd data-s="people">…</dd></div>
+    <div><dt>دخلوا من أي مكان تاني</dt><dd data-o="people">…</dd></div>
+    <div><dt>اتفاعلوا منهم</dt><dd data-o="act">…</dd></div>
   </dl>
   <button type="button" id="again">حدّث الأرقام</button>
   <p id="state" role="status"></p>
-  <p class="note">التفاعل يعني الشخص ضغط أي زرار أو كتب اسم على البطاقة. كل موبايل بيتحسب مرة واحدة، والموبايل اللي فاتح الصفحة دي مش بيتحسب.</p>
+  <p class="note">التفاعل يعني الشخص ضغط أي زرار أو كتب اسم. كل موبايل بيتحسب مرة واحدة، والموبايل اللي فاتح الصفحة دي مش بيتحسب.</p>
 </main>
 <script>
 {
@@ -82,7 +87,7 @@ p{margin:12px 0 0}.note{font-size:.95rem;color:#3f4f43}
   async function load() {
     again.disabled = true; $('#state').textContent = 'بنجيب الأرقام…';
     const jobs = [...document.querySelectorAll('[data-n]')].map(e => [e, src + '-' + e.dataset.n])
-      .concat([...document.querySelectorAll('[data-o]')].map(e => [e, 'other-' + e.dataset.o]), days);
+      .concat([...document.querySelectorAll('[data-o]')].map(e => [e, 'other-' + e.dataset.o]), [...document.querySelectorAll('[data-s]')].map(e => [e, 'share-' + e.dataset.s]), days);
     const got = {};
     await Promise.all(jobs.map(async ([e, k]) => { got[k] = await get(k); e.textContent = fmt(got[k]) }));
     const p = got[src + '-people'], a = got[src + '-act'];

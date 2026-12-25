@@ -99,7 +99,7 @@
   [...ink, tie].forEach(e => near.observe(e));
   const contact = new Set();
   const contactWatch = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? contact.add(e.target) : contact.delete(e.target)); reachSeen = contact.size > 0; ask() });
-  $$('.doors,.end').forEach(e => contactWatch.observe(e));
+  $$('.doors,.join,.end').forEach(e => contactWatch.observe(e));
   addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); ask();
 
   /* الاسم على البطاقة */
@@ -130,4 +130,26 @@
     };
   });
   cam.onclick = () => $('button.on', table)?.click();
+
+  /* ترحيب بالاسم: الاسم بيفضل على الموبايل ده بس */
+  $('#hello').onsubmit = e => {
+    e.preventDefault();
+    const box = $('#hello-name'), name = box.value.trim();
+    if (!name) return box.focus();
+    const now = Date.now(), when = now < +target ? `مستنيينك يوم ${say({ weekday: 'long' })}.` : now < dayEnd ? 'مستنيينك النهارده.' : 'نوّرت روفا.';
+    $('#hello-out').textContent = `أهلاً يا ${name}! ${when}`;
+    box.blur();
+  };
+
+  /* مشاركة الخبر */
+  $('[data-share]').onclick = async () => {
+    const link = new URL('?src=share', location.href.split(/[?#]/)[0]).href;
+    const text = Date.now() < +target
+      ? `افتتاح روفا هاند ميد يوم ${say({ weekday: 'long' })} ${say({ day: 'numeric', month: 'long' })}${S.openingTime ? ' الساعة ' + say({ hour: 'numeric', minute: '2-digit' }) : ''}. هدايا وخامات هاند ميد في بنها.`
+      : 'روفا هاند ميد في بنها: هدايا وخامات هاند ميد في مكان واحد.';
+    if (navigator.share) {
+      try { return await navigator.share({ title: 'روفا هاند ميد', text, url: link }) } catch (e) { if (e.name === 'AbortError') return }
+    }
+    location.href = 'https://wa.me/?text=' + encodeURIComponent(text + '\n' + link);
+  };
 }
