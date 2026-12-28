@@ -1,0 +1,5 @@
+*.mp4
+node_modules/
+.hyperframes/
+renders/
+__pycache__/
