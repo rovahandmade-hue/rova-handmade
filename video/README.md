@@ -5,4 +5,4 @@
 
 Render: `cd video/demo && python3 gen.py && hyperframes check && hyperframes render --output out.mp4 --quality high`
 
-Captions: set `HF_HUB_DISABLE_XET=1` before running faster-whisper, so the model downloads through the allowed hosts.
+Captions: `HF_HUB_DISABLE_XET=1 /opt/video-py/bin/python captions.py input.mp4 ar > words.json` (the setting makes the model download through the allowed hosts).
